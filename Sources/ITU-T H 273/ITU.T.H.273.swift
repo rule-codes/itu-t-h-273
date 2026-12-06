@@ -1,4 +1,4 @@
-public import ITU
+public import ITU_T_H
 /// ITU-T H.273: coding-independent code points for video signal type identification.
 ///
 /// The code points say how a decoder turns coded samples back into colour: which primaries,
