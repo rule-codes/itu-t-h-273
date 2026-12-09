@@ -1,6 +1,6 @@
 # itu-t-h-273
 
-Use this package when you need to read or write the H.273 code points that tell a decoder how to turn coded video samples back into colour: primaries, transfer characteristics, matrix coefficients and the full range flag. Start from `ITU.T.H.`273`.Signal`, which holds all four. The package only names a signal type. If you need the BT.709 colour values and Y′CbCr arithmetic themselves, use swift-itu-r-bt-709.
+Use this package when you need to read or write the H.273 code points that tell a decoder how to turn coded video samples back into colour: primaries, transfer characteristics, matrix coefficients and the full range flag. Start from `ITU.T.H.`273`.Signal`, which holds all four. The package only names a signal type. If you need the BT.709 colour values and Y′CbCr arithmetic themselves, use itu-r-bt-709.
 
 ## Laws
 
