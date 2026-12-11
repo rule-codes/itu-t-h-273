@@ -23,4 +23,16 @@ import Testing
         #expect(ITU.T.H.`273`.Primaries.displayP3.rawValue == 12)
         #expect(ITU.T.H.`273`.Transfer.pq.rawValue == 16 && ITU.T.H.`273`.Transfer.hlg.rawValue == 18)
     }
+
+    @Test func `codes joins primaries, transfer and matrix with hyphens and leaves out the range flag`() {
+        let full = ITU.T.H.`273`.Signal(primaries: .bt709, transfer: .bt709, matrix: .bt709, range: .full)
+        #expect(full.codes == "1-1-1")
+        #expect(full.codes == ITU.T.H.`273`.Signal.bt709.codes)
+        #expect(full != .bt709)
+    }
+
+    @Test func `BT.709 is 1-1-1 at limited range`() {
+        #expect(ITU.T.H.`273`.Signal.bt709.codes == "1-1-1")
+        #expect(ITU.T.H.`273`.Signal.bt709.range == .limited)
+    }
 }
