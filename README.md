@@ -6,7 +6,7 @@ Class: standard.
 
 ## Products
 
-- `ITU-T H 273` (library)
+- `ITU T H 273` (library)
 
 ## Platforms
 
