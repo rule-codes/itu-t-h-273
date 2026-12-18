@@ -19,7 +19,9 @@ import Testing
         #expect(ITU.T.H.`273`.Primaries.allCases.map(\.rawValue) == [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 22])
         #expect(ITU.T.H.`273`.Transfer.allCases.map(\.rawValue) == Array(1...18).filter { $0 != 3 })
         #expect(ITU.T.H.`273`.Matrix.allCases.map(\.rawValue) == Array(0...14).filter { $0 != 3 })
+        #expect(ITU.T.H.`273`.Primaries(rawValue: 3) == nil)
         #expect(ITU.T.H.`273`.Transfer(rawValue: 3) == nil)
+        #expect(ITU.T.H.`273`.Matrix(rawValue: 3) == nil)
         #expect(ITU.T.H.`273`.Primaries.displayP3.rawValue == 12)
         #expect(ITU.T.H.`273`.Transfer.pq.rawValue == 16 && ITU.T.H.`273`.Transfer.hlg.rawValue == 18)
     }
