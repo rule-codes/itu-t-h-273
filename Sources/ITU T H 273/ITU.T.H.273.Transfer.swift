@@ -1,5 +1,5 @@
 extension ITU.T.H.`273` {
-    @frozen public enum Transfer: UInt8, Sendable, Hashable, CaseIterable {
+    @frozen public enum Transfer: UInt8, Hashable, CaseIterable {
         case bt709 = 1
         case unspecified = 2
         case gamma22 = 4

@@ -1,5 +1,5 @@
 extension ITU.T.H.`273` {
-    @frozen public struct Signal: Sendable, Hashable {
+    @frozen public struct Signal: Hashable {
         public var primaries: Primaries
         public var transfer: Transfer
         public var matrix: Matrix

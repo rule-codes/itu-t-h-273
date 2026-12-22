@@ -1,5 +1,5 @@
 extension ITU.T.H.`273` {
-    @frozen public enum Matrix: UInt8, Sendable, Hashable, CaseIterable {
+    @frozen public enum Matrix: UInt8, Hashable, CaseIterable {
         case identity = 0
         case bt709 = 1
         case unspecified = 2
